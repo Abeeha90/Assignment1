@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.top-right-links {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
+
+.top-right-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #1a0dab;
+  font-size: 14px;
+}
+.logo {
+  width: 272px;
+  margin-bottom: 30px;
+}
+
+.center-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 24px;
+  border: 1px solid #dfe1e5;
+  box-shadow: none;
+  font-size: 16px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons input {
+  padding: 10px 20px;
+  margin: 5px;
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buttons input:hover {
+  border: 1px solid #c6c6c6;
+}
+
+.advanced-container {
+  padding: 40px;
+  text-align: left;
+  max-width: 600px;
+  margin: 100px auto;
+}
+
+.advanced-container label {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.advanced-container input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+.advanced-btn {
+  margin-top: 20px;
+  background-color: #4d90fe;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.advanced-btn:hover {
+  background-color: #357ae8;
+}
